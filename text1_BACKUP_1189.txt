@@ -1,0 +1,6 @@
+<<<<<<< HEAD
+Hey there from the main this is from the main branch
+=======
+Hey there from the main from the
+feature branch 
+>>>>>>> feature_br
